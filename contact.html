@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Horizon Tours Rwanda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+        <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-mountain"></i>
+                Horizon Tours Rwanda
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="tours.html">Our Tours</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+
+            <ul class="mobile-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Our Tours</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="pt-20 pb-16">
+        <div class="max-w-4xl mx-auto px-6">
+            <h1 class="text-5xl heading-font font-bold text-center">Get in Touch</h1>
+            <p class="text-center text-gray-600 mt-4">We reply within 2 hours during business days</p>
+
+            <form id="contact-form" onsubmit="handleQuoteSubmit(event)" class="mt-12 bg-white dark:bg-gray-800 p-10 rounded-3xl shadow">
+                <!-- Form fields similar to modal -->
+                <button type="submit" class="w-full py-5 bg-emerald-600 text-white rounded-3xl font-semibold text-lg">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Tours - Horizon Tours Rwanda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+        <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-mountain"></i>
+                Horizon Tours Rwanda
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="tours.html" class="active">Our Tours</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+
+            <ul class="mobile-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Our Tours</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- ... (Same navbar code as above) ... -->
+
+    <section class="pt-20 pb-16 bg-gray-50 dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <h1 class="text-5xl heading-font font-bold text-center mb-4">Our Signature Tours</h1>
+            <p class="text-center text-gray-600 max-w-lg mx-auto">Choose from our carefully crafted experiences</p>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+                <div class="bg-white dark:bg-gray-800 rounded-3xl overflow-hidden card-hover">
+                    <img src="dl.beatsnoop.com-final-rg4nk718zw-1024x653-1.jpg" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-semibold text-2xl">Mountain Gorilla Trekking</h3>
+                        <p class="text-emerald-600">Volcanoes National Park • 1 to 3 Days</p>
+                        <p class="text-sm text-gray-500 mt-3">From $1,790 per person</p>
+                        <button onclick="showModal()" class="mt-6 w-full py-3 bg-emerald-600 text-white rounded-2xl">Book This Tour</button>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 rounded-3xl overflow-hidden card-hover">
+                    <img src="emmy-shingiro-Vlm1OUDjgs4-unsplash.jpg" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-semibold text-2xl">Safari Activities at Akagera</h3>
+                        <p class="text-emerald-600">Akagera National Park • 1 to 3 Days</p>
+                        <p class="text-sm text-gray-500 mt-3">From $1,200 per person</p>
+                        <button onclick="showModal()" class="mt-6 w-full py-3 bg-emerald-600 text-white rounded-2xl">Book This Tour</button>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 rounded-3xl overflow-hidden card-hover">
+                    <img src="site_1697_0013-1200-630-20250507170937.jpg" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-semibold text-2xl">Forest And Wild Animal</h3>
+                        <p class="text-emerald-600">Nyungwe National Park • 1 to 4 Days</p>
+                        <p class="text-sm text-gray-500 mt-3">From $1,320 per person</p>
+                        <button onclick="showModal()" class="mt-6 w-full py-3 bg-emerald-600 text-white rounded-2xl">Book This Tour</button>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 rounded-3xl overflow-hidden card-hover">
+                    <img src="ZiJ1HmUr8CTuJcRsEfCcvj5aQxpyyt-metabHd5Z2djLmpwZw==-.jpg" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-semibold text-2xl">Green Hills Adventure</h3>
+                        <p class="text-emerald-600">Bigogwe Green Hills • 1 to 3 Days</p>
+                        <p class="text-sm text-gray-500 mt-3">From $1,540 per person</p>
+                        <button onclick="showModal()" class="mt-6 w-full py-3 bg-emerald-600 text-white rounded-2xl">Book This Tour</button>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 rounded-3xl overflow-hidden card-hover">
+                    <img src="nyungwe-zipline-and-rope-course-adventure.jpg" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-semibold text-2xl">Zipeline Above The forest</h3>
+                        <p class="text-emerald-600">Nyungwe National Park • 1 to 5 Days</p>
+                        <p class="text-sm text-gray-500 mt-3">From $1,790 per person</p>
+                        <button onclick="showModal()" class="mt-6 w-full py-3 bg-emerald-600 text-white rounded-2xl">Book This Tour</button>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 rounded-3xl overflow-hidden card-hover">
+                    <img src="inyambo_ni_zimwe_mu_nka_zororerwa_mu_bigogwe.jpg" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-semibold text-2xl">Inyambo Culture Trekking</h3>
+                        <p class="text-emerald-600">Bigogwe Green Hills • 1 to 4 Days</p>
+                        <p class="text-sm text-gray-500 mt-3">From $1,100 per person</p>
+                        <button onclick="showModal()" class="mt-6 w-full py-3 bg-emerald-600 text-white rounded-2xl">Book This Tour</button>
+                    </div>
+                </div>
+
+
+                <!-- Add more tour cards as needed -->
+            </div>
+        </div>
+    </section>
+
+        <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo-footer">
+                        <i class="fas fa-mountain"></i>
+                        Horizon Tours Rwanda
+                    </div>
+                    <p>Creating unforgettable journeys through Rwanda’s national parks and cultural heritage since 2018.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Tours</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Popular Experiences</h4>
+                    <ul>
+                        <li><a href="tours.html">Gorilla Trekking</a></li>
+                        <li><a href="tours.html">Chimpanzee Tracking</a></li>
+                        <li><a href="tours.html">Akagera Big Five Safari</a></li>
+                        <li><a href="tours.html">Bigogwe Cultural Tour</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</p>
+                    <p><i class="fas fa-phone"></i> +250 788 123 456</p>
+                    <p><i class="fas fa-envelope"></i> hello@horizontours.rw</p><br>
+                    <a href="contact.html" class="btn-footer">Get in Touch</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Horizon Tours Rwanda. All Rights Reserved.</p>
+                <p class="privacy">Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
